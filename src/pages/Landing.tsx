@@ -721,7 +721,7 @@ function Security() {
             <img src="/landing/dami-3-duo.jpg" alt="" />
             <div>
               <strong>“I sleep well.”</strong>
-              <small>Dammie · verified 2FA user</small>
+              <small>Dammie · verified user</small>
             </div>
           </div>
         </motion.div>
@@ -767,7 +767,7 @@ function Footer() {
           <Link to="/login">Log in</Link>
           <Link to="/register">Sign up</Link>
         </div>
-        <small>© {new Date().getFullYear()} LolaPay. Built for the Abbey FullStack Engineer Challenge.</small>
+        <small>© {new Date().getFullYear()} LolaPay. Built for More.</small>
       </div>
     </footer>
   );
